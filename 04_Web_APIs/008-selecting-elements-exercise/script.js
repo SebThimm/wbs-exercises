@@ -22,7 +22,7 @@
 //    * Select the .hero-content div and add a new p element with the text "Open daily from 7 AM to 9 PM." inside it.
 
 
-const heroTitle = document.querySelector('.hero-content h1');
+const heroTitle = document.querySelector('.hero-content h1'); // normally not necessary in best practice, as there should only ever be one h1 per *.html file.
 console.log(heroTitle);
 
 const navLinks = document.querySelectorAll('.nav-list a');
