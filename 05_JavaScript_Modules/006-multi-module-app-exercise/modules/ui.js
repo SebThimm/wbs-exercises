@@ -102,28 +102,28 @@ const createCartItem = (item) => {
   img.src = item.image;
   img.alt = item.title;
   
-  const div1 = document.createElement('div');
-  div1.className = 'min-w-0 flex-1';
+  const prodInfo = document.createElement('div');
+  prodInfo.className = 'min-w-0 flex-1';
     const title = document.createElement('p');
     title.textContent = item.title;
     title.className = 'truncate font-medium';
     const price = document.createElement('p');
     price.textContent = formatPrice(item.price);
     price.className = 'text-sm text-slate-500';
-  div1.append(title, price);
+  prodInfo.append(title, price);
 
-  const div2 = document.createElement('div');
-  div2.className = 'flex items-center gap-2';
+  const quantControls = document.createElement('div');
+  quantControls.className = 'flex items-center gap-2';
     const decreaseBtn = createCartButton('−', 'decrease', item.id, 'Decrease quantity');
     const quantity = document.createElement('span');
     quantity.textContent = item.quantity;
     quantity.className = 'w-6 text-center';
     const increaseBtn = createCartButton('+', 'increase', item.id, 'Increase quantity');
-  div2.append(decreaseBtn, quantity, increaseBtn);
+  quantControls.append(decreaseBtn, quantity, increaseBtn);
 
   const trashBtn = createCartButton('🗑', 'remove', item.id, 'Remove item');
   
-  li.append(img, div1, div2, trashBtn);
+  li.append(img, prodInfo, quantControls, trashBtn);
 
   return li;
 };
