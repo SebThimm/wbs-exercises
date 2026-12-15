@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fake Store</title>
+    <!-- TailwindCSS v4 via CDN (browser build, compiles classes at runtime) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- type="module" enables import/export. Modules are deferred automatically,
+         so the DOM is ready when index.js runs. -->
+    <script type="module" src="./index.js"></script>
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-800">
+    <header class="sticky top-0 z-10 bg-white/90 shadow-sm backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <h1 class="text-2xl font-bold tracking-tight">🛍️ Fake Store</h1>
+        <!-- A <button>, not a <div>: it's keyboard-focusable and announced as clickable -->
+        <button id="cart-button" class="relative cursor-pointer text-3xl" aria-label="Open cart">
+          🛒
+          <span
+            id="cart-count"
+            class="absolute -right-3 -top-2 rounded-full bg-rose-500 px-2 text-xs font-bold leading-5 text-white"
+            >0</span
+          >
+        </button>
+      </div>
+    </header>
+
+    <section class="bg-gradient-to-r from-indigo-600 to-violet-600 text-white">
+      <div class="mx-auto max-w-6xl px-4 py-16 text-center">
+        <h2 class="text-4xl font-extrabold md:text-5xl">Everything you need. Nothing you don't.</h2>
+        <p class="mt-4 text-lg text-indigo-100">Fresh products straight from the Fake Store API.</p>
+      </div>
+    </section>
+
+    <main class="mx-auto max-w-6xl px-4 py-12">
+      <div id="status" class="text-center text-slate-500"></div>
+      <div id="product-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+    </main>
+
+    <!-- Cart drawer. Hidden by default; ui.js toggles the `hidden` class. -->
+    <div id="cart-overlay" class="fixed inset-0 z-20 hidden">
+      <!-- Backdrop: dims the page, clicking it closes the drawer -->
+      <div id="cart-backdrop" class="absolute inset-0 bg-black/50"></div>
+
+      <aside
+        class="absolute right-0 top-0 flex h-full w-full max-w-md flex-col bg-white shadow-xl"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cart-title"
+      >
+        <div class="flex items-center justify-between border-b px-6 py-4">
+          <h2 id="cart-title" class="text-xl font-bold">Your cart</h2>
+          <button id="cart-close" class="cursor-pointer text-2xl text-slate-400 hover:text-slate-700" aria-label="Close cart">
+            ×
+          </button>
+        </div>
+
+        <!-- ui.js fills this list with one <li> per cart item -->
+        <ul id="cart-items" class="flex-1 divide-y overflow-y-auto px-6"></ul>
+
+        <div class="border-t px-6 py-4">
+          <p id="cart-summary" class="flex justify-between text-lg font-semibold"></p>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
