@@ -1,4 +1,4 @@
-# ![📚](https://s.w.org/images/core/emoji/17.0.2/svg/1f4da.svg) What is React?
+# 📚 What is React?
 
 React is an open-source JavaScript library, originally developed by Facebook, that helps developers build dynamic, highly interactive user interfaces for web and native applications. Instead of manipulating the browser’s DOM directly, React introduces a “virtual DOM”: an in-memory representation of the interface that React efficiently updates and reconciles whenever data changes, leading to smooth, performant rendering.
 

@@ -1,4 +1,4 @@
-# ![📚](https://s.w.org/images/core/emoji/17.0.2/svg/1f4da.svg) Creating and nesting components
+# 📚 Creating and nesting components
 
 ### Components as pure functions
 

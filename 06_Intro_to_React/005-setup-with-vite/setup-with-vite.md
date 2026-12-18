@@ -1,4 +1,4 @@
-# ![📖](https://s.w.org/images/core/emoji/17.0.2/svg/1f4d6.svg) Setup with Vite
+# 📖 Setup with Vite
 
 Setting up Vite completely from scratch was the perfect first stop on our "build tool tour." Doing it manually let us see exactly what a bundler does (compile, bundle, serve, hot-reload) and how it wires everything together through the package.json. But as we step into the world of React, which requires a bit more configuration for things like JSX and framework-specific tricks, we don't want to build our environment by hand every single time. Now that we understand the magic behind the curtain, we can leverage Vite's automated scaffolding to set up our perfect React environment in seconds.
 
@@ -13,7 +13,7 @@ All the React examples you’ll find embedded in the LMS can be downloaded. Doin
 npm i && npm run dev
 ```
 
-- Profit ![🎉](https://s.w.org/images/core/emoji/17.0.2/svg/1f389.svg)
+- Profit 🎉
 
 ### How to Set Up a New React App with Vite
 

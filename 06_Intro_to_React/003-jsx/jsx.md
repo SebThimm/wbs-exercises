@@ -1,4 +1,4 @@
-# ![📚](https://s.w.org/images/core/emoji/17.0.2/svg/1f4da.svg) JSX
+# # 📚 JSX
 
 JSX (JavaScript XML) is a **syntax extension** that lets you embed HTML-like tags directly inside JavaScript. Browsers can’t read JSX, but your build tool **transpiles** it into plain JavaScript before it ever reaches production code.
 
