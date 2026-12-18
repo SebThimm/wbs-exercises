@@ -1,0 +1,146 @@
+/* ===== Palette — CSS variables, reuse them with var(--name) ===== */
+:root {
+  --bg: #0f0f0f;
+  --surface: #1c1c1c; /* slightly lighter than bg — for cards, header */
+  --text: #f5f5f5;
+  --muted: #a0a0a0;
+  --accent: #c6ff00; /* neon lime */
+}
+
+/* ===== Base ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* on * so it applies to every element, not just body */
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+h1,
+h2,
+h3 {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--surface);
+  position: sticky;
+  top: 0;
+}
+
+.header__logo {
+  margin: 0;
+  color: var(--accent);
+}
+
+.nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav__link {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.nav__link:hover {
+  color: var(--accent);
+}
+
+/* ===== Hero ===== */
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 5rem;
+  background: linear-gradient(135deg, #0f0f0f 0%, #2a2a2a 100%);
+}
+
+.hero__title {
+  font-size: 4rem;
+  margin-bottom: 0;
+}
+
+.hero__title span {
+  color: var(--accent);
+}
+
+.hero__text {
+  color: var(--muted);
+  font-size: 1.25rem;
+}
+
+.hero__button {
+  background: var(--accent);
+  color: var(--bg);
+  padding: 1rem 2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  transition: transform 0.2s;
+}
+
+.hero__button:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Services ===== */
+.services {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.service-card {
+  text-align: left;
+  background: var(--surface);
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  border-top: 4px solid; /* colour set per card via inline style */
+}
+
+.service-card__text {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: var(--surface);
+  padding: 2rem;
+  text-align: center;
+  border-top: 1px solid var(--accent);
+}
+
+.footer__text {
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin: 0;
+}

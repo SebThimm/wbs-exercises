@@ -1,7 +1,7 @@
 const Footer = () => {
   return (
-    <footer>
-        <p>Some Footer content!</p>
+    <footer className="footer">
+        <p className="footer__text">© 2026 Relentless Fitness Studio. All rights reserved.</p>
     </footer>
   );
 };
