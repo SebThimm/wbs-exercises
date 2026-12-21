@@ -1,15 +1,3 @@
-// TODO 3a: Write a component `Grade` that receives a `gpa` prop (destructure it!)
-
-// TODO 3b: Work out the letter grade from the gpa.
-//   Hint: check from the TOP down (>= 97, then >= 93, ...).
-//   Then you only ever need ONE comparison per grade, and the first match wins.
-//   An if / else if chain or a small helper function both work.
-
-// TODO 3c: Return a <p> that shows the letter.
-//   If the letter is "F", the text should be red.
-//   Hint: the `style` prop takes an object, and the value can be a ternary.
-
-// TODO 3d: Don't forget to export it.
 
 const getLetter = (gpa) => {
     if (gpa >= 97) return "A+";
